@@ -9,6 +9,7 @@ Tự giải từng ca trước khi xem ground truth. Ghi rõ ca đã sửa, lý 
 | A12 | `time=""`, `seat_type=""`, `missing=time;seats` (`NEEDS_REVIEW`) | Giữ nguyên, bỏ `NEEDS_REVIEW` | `"10h"` không ghi 24h hoặc buổi rõ ràng nên không tự suy diễn; `"giường nằm"` không rõ `duoi`/`tren` nên để trống |
 | A15 | `time=""`, `missing=time` | Giữ nguyên sau khi kiểm lại lịch chạy | Chiều `Đà Nẵng → Hà Nội` chỉ có `18:00` và `20:30`, không có `19:30` (giờ chiều ngược lại) nên `time` trống |
 | A16 | `intent=dat_ve`, `missing=""` (`NEEDS_REVIEW`) | Giữ nguyên, bỏ `NEEDS_REVIEW` | Khách đặt điều kiện `"nếu có cho mình đặt..."` kèm đủ 5 trường thông tin nên ưu tiên `dat_ve` |
+| A22 | Thiếu 1 dấu phẩy làm `rationale` lệch sang cột `missing` | Thêm đủ dấu phẩy để `missing=""` và `rationale` đúng cột | Phát hiện khi chạy v2; sửa lỗi định dạng CSV trong `2-dataset.csv` và chấm lại cả v1, v2 |
 
 ## Soát chéo 5 ca với bạn cùng bàn
 

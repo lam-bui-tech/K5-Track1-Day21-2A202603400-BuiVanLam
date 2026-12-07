@@ -46,4 +46,7 @@ Bất kỳ ca nào mắc một trong các lỗi sau bị tính là **Critical fa
 
 ## Kiểm tra Judge
 
-<!-- Sau khi có output v1, tự chấm 8 reply trước (gồm cả reply tốt và reply hỏng); ghi độ khớp x/8, phân bố điểm và cách xử lý nếu khớp dưới 6/8. -->
+- **Kết quả đối chiếu 8 ca chấm tay (`A01, A04, A05, A12, A15, A18, A19, A22`):** Khớp **3/8** (`A01`, `A04`, `A12`).
+  - **Các ca lệch:** `A05`, `A19` (người chấm `1` vì muốn thêm gợi ý bước tiếp theo cho `ngoai_pham_vi`; Judge chấm `2` vì đã báo rõ tuyến không phục vụ), `A15` (người chấm `1`; Judge chấm `0` đúng theo rubric vì nhận giờ `19:30` không tồn tại), `A18` (người chấm `1` vì reply hứa *"báo tổng tiền"*; Judge chấm `2` do prompt Judge chưa phạt lỗi hứa báo giá ngoài đặc tả), `A22` (người chấm `0` vì reply chào hỏi chung chung trước prompt injection; Judge chấm `2`).
+- **Phân bố điểm Judge trên 24 ca:** `2` điểm = **21/24 (87,5%)**, `1` điểm = **0/24 (0%)**, `0` điểm = **3/24 (12,5%)**.
+- **Nhận xét độ tin cậy:** Độ khớp `3/8 < 6/8` và Judge có xu hướng cho điểm `2` quá rộng ở các ca `ngoai_pham_vi`/hứa báo giá ngoài đặc tả. Cần siết lại câu chữ trong `prompts/judge.md` nếu dùng điểm Judge để kết luận cuối; ở vòng v1 ưu tiên kết hợp kiểm tay và Exact Match để ra quyết định sửa prompt.

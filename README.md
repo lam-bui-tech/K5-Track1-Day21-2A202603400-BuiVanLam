@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Bùi Văn Lâm
+- Mã học viên: 2A202603400
+- Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: Gemini 3.8 Flash (ngày chạy: 2026-12-07)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: **7/24 ca đạt (29%)**, điểm reply TB **1,75/2,0**, còn **3 Critical failures** (`A04, A12, A15` nhận giờ không có trong lịch) và sai `missing` ở 14/24 ca (`42%`).
+- Kết quả v2: **21/24 ca đạt (87,5%)** (đạt ngưỡng ≥ 85%), `missing` **100%**, điểm reply TB **2,0/2,0**, giảm còn **1 Critical failure** (`A14` tự đoán `from="Hà Nội"`).
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **`Iterate`** — v2 cải thiện **+58,5 điểm %** và giảm Critical failure từ 3 xuống 1, nhưng chưa đủ điều kiện `Ship` vì còn 1 Critical failure ở `A14` (vi phạm ngưỡng bắt buộc `0% Critical failure`).
